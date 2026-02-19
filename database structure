@@ -1,0 +1,25 @@
+Column	Purpose
+id	Primary Key, auto-increment
+member_id	Employee ID of the resigning member
+leader_id	Leader/Supervisor ID (nullable)
+sangh_code	From employee profile
+resignation_date	Date member submitted resignation
+reason	Reason for resignation
+exit_type	voluntary/termination/retirement/demise
+status	pending/accepted/rejected/negotiation
+lwd	Last Working Date (set by Leader/Admin)
+lwd_updated_by	ID of Leader/Admin who set LWD
+notice_period_days	Days of notice period
+leader_remarks	Leader/Admin remarks
+revoked_at	Timestamp if resignation revoked
+accepted_at	Timestamp if resignation accepted
+step_current	Workflow step (1=Initiated, 2=Leader, …)
+created_at	Record created timestamp
+updated_at	Record updated timestamp
+selected_members	JSON array of selected members
+phone	Employee phone number
+email_id	Employee email
+sangh_name	Employee Sangh name
+designation	Employee designation
+member_name	Employee name
+member_emp_code	Employee code
